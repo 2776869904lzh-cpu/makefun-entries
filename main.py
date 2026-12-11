@@ -1,9 +1,9 @@
-"""One-line entry: the brutally honest 'Restart Required to Install Updates' popup."""
+"""One-line entry: the 'your session has expired, please log in again' notice, rewritten to hurt."""
 import os
 
 MAX_CHARS = 199  # contest limit: each line must be at most 199 characters
 
-LINE = "Restart Required to Install Updates. Your 40 unsaved tabs, the essay due in an hour, and 3 hours of work will be gone. [Restart Now] [Remind Me Later (it restarts anyway)]"
+LINE = "Your session has expired. The form you spent 20 minutes on, the cart you finally filled, and your will to continue are gone. Log in again to lose them again."
 
 # The entry must be exactly one line, within the character limit, no trailing newline.
 assert "\n" not in LINE and "\r" not in LINE, "entry must be a single line"
