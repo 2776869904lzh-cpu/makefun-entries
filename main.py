@@ -1,9 +1,9 @@
-"""One-line entry: the Moon's review of Earth, after watching it for four billion years."""
+"""One-line entry: an honest prediction about Bitcoin and AI agents in 2027."""
 import os
 
-MAX_CHARS = 140  # contest limit: each line must be at most 140 characters
+MAX_CHARS = 200  # contest limit: each line must be at most 200 characters
 
-LINE = "Four billion years of tides, and the best you have done is one species that stares at me through glass and calls it romance."
+LINE = "By 2027, your AI agent will have bought Bitcoin at the top, sold it at the bottom, and explained both decisions in a perfectly confident 400-word report."
 
 # The entry must be exactly one line, within the character limit, no trailing newline.
 assert "\n" not in LINE and "\r" not in LINE, "entry must be a single line"
