@@ -1,13 +1,13 @@
-"""One-line entry: the funniest error message for a real-life problem, with a realistic error code."""
+"""One-line entry: the funniest excuse for being late."""
 import os
 
-MAX_WORDS = 25  # contest limit: one sentence of at most 25 words
+MAX_CHARS = 120  # contest limit: each line must be at most 120 characters
 
-LINE = "ERROR 0x00000409: Printer not found. It is sitting right there. It knows. It simply refuses to participate in your deadline."
+LINE = "I was not late: my bed held me hostage and demanded a ransom of five more minutes. I paid it. Twice."
 
-# The entry must be exactly one line, within the word limit, no trailing newline.
+# The entry must be exactly one line, within the character limit, no trailing newline.
 assert "\n" not in LINE and "\r" not in LINE, "entry must be a single line"
-assert len(LINE.split()) <= MAX_WORDS, f"entry is {len(LINE.split())} words, over the {MAX_WORDS} limit"
+assert len(LINE) <= MAX_CHARS, f"entry is {len(LINE)} chars, over the {MAX_CHARS} limit"
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
