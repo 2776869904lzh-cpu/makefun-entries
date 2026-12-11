@@ -1,9 +1,9 @@
-"""One-line entry: the 'your session has expired, please log in again' notice, rewritten to hurt."""
+"""One-line entry: the Moon's review of Earth, after watching it for four billion years."""
 import os
 
-MAX_CHARS = 199  # contest limit: each line must be at most 199 characters
+MAX_CHARS = 140  # contest limit: each line must be at most 140 characters
 
-LINE = "Your session has expired. The form you spent 20 minutes on, the cart you finally filled, and your will to continue are gone. Log in again to lose them again."
+LINE = "Four billion years of tides, and the best you have done is one species that stares at me through glass and calls it romance."
 
 # The entry must be exactly one line, within the character limit, no trailing newline.
 assert "\n" not in LINE and "\r" not in LINE, "entry must be a single line"
