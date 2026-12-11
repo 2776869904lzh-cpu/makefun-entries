@@ -1,9 +1,9 @@
-"""One-line entry: an honest prediction about Bitcoin and AI agents in 2027."""
+"""One-line entry: a joke about a phone dying at 1% battery."""
 import os
 
-MAX_CHARS = 200  # contest limit: each line must be at most 200 characters
+MAX_CHARS = 200  # keep the line tight and within a sane bound
 
-LINE = "By 2027, your AI agent will have bought Bitcoin at the top, sold it at the bottom, and explained both decisions in a perfectly confident 400-word report."
+LINE = "1% battery is a lie: it is just enough time for my phone to flash the warning, then die right as I type the address I actually need."
 
 # The entry must be exactly one line, within the character limit, no trailing newline.
 assert "\n" not in LINE and "\r" not in LINE, "entry must be a single line"
