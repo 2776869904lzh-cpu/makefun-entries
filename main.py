@@ -1,9 +1,9 @@
-"""One-line entry: a joke about a phone dying at 1% battery."""
+"""One-line entry: the excuse for why it works on your machine but not in production."""
 import os
 
-MAX_CHARS = 200  # keep the line tight and within a sane bound
+MAX_CHARS = 200  # contest limit: each line must be at most 200 characters
 
-LINE = "1% battery is a lie: it is just enough time for my phone to flash the warning, then die right as I type the address I actually need."
+LINE = "It works on my machine because my machine has three years of undocumented fixes, a config file I wrote at 2 a.m., and a folder named do_not_delete_final_v2_REAL."
 
 # The entry must be exactly one line, within the character limit, no trailing newline.
 assert "\n" not in LINE and "\r" not in LINE, "entry must be a single line"
